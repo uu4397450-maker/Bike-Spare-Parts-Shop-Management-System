@@ -1,0 +1,12 @@
+# Libraries
+lib/
+*.zip
+*.nbm
+*.jar
+
+# Build output
+build/
+dist/
+
+# IDE files
+nbproject/private/

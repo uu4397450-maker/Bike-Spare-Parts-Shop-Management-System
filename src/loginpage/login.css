@@ -1,0 +1,33 @@
+
+
+.mainFxmlClass {
+
+}
+.button{
+    -fx-background-color: #55552b;
+    -fx-text-fill:white;
+    -fx-background-radius:16px; 
+        
+}
+.button:hover{
+    -fx-background-color: #196619
+}
+.textfield {
+    -fx-background-radius:50px;
+    -fx-border-radius: 50px;
+    
+}
+.button1{
+    -fx-background-color: #55552b;
+    -fx-text-fill:white;
+    -fx-background-radius:16px; 
+}
+.button1:hover{
+     -fx-background-color: #196619;
+}
+.butt:hover{
+   -fx-background-color: #196619 ;
+}
+.lab:hover{
+    -fx-background-color: #264d00;
+}

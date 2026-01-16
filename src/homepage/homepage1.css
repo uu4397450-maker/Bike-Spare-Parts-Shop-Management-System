@@ -1,0 +1,52 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+.shadow{
+    -fx-effect: dropshadow(three-pass-box,rgb(0,0,0,0.5),5,0,0,0);
+}
+.header{
+    -fx-background-color:linear-gradient(to bottom right,#098c53,#246861);
+}
+.nav-form{
+    -fx-background-color:linear-gradient(to bottom right,#0f6789,#286155);
+}
+.button:hover{
+    -fx-background-color: #196619;
+}
+.panel1{
+    -fx-background-color:linear-gradient(to bottom right, #004d4d,#009999);
+}
+.panel2{
+    -fx-background-color:linear-gradient(to bottom right,#527a7a,#2d8659);
+}
+
+
+.text-field:hover {
+    -fx-border-color: #4CAF50; /* Green border on hover */
+    -fx-background-color: #f7f7f7; /* Light background on hover */
+}
+
+.table-view{
+    -fx-background-color:transparent;
+    -fx-padding:0;
+    -fx-border-color: linear-gradient(to bottom right,#0f6789,#286155);
+    -fx-border-radius: 5px;
+    -fx-border-width: 1.5px;
+}
+.table-view .column-header-background {
+    -fx-background-color:linear-gradient(to bottom right,#0f6789,#286155);
+    -fx-background-insets: 0 0 0 0 ;
+}
+
+.table-view .column-header, .filter {
+     -fx-background-color:transparent;
+     -fx-side: 40px;
+}
+
+.table-view .column-header,.lable{
+    -fx-text-fill: white ;
+}
